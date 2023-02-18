@@ -4,4 +4,4 @@
 
 *Diagramme UML*
 
-- [Objet et classes]
+- [Objet et classes](UML_CLASS_OBJECT)
